@@ -22,7 +22,13 @@ import io.cucumber.testng.CucumberOptions;
                 "pretty",
                 "html:test-output/ui_performance/cucumber/cucumber.html",
                 "json:test-output/ui_performance/cucumber/cucumber.json",
-                "junit:test-output/ui_performance/cucumber/cucumber.xml"
+                "junit:test-output/ui_performance/cucumber/cucumber.xml",
+                "html:target/cucumber-reports.html",  // Generate an HTML report at target/cucumber-reports.html
+                "com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:",  // Adapter for ExtentReports (requires dependency)
+                "timeline:test-output-thread/",       // Produce a timeline report in the specified folder
+                "com.ptaf.reporting.PerFeatureReportListener",
+                "com.ptaf.reporting.SoftAssertionReportListener"  // marks soft-failed steps as FAILED in Extent/PDF reports  // Per-feature individual reports (controlled by reporting.per_feature_reports_enabled in config.yml)
+
         },
         monochrome = true
 )

@@ -104,7 +104,7 @@ ui_performance:
   browser:
     # true: browsers run invisibly; recommended for performance runs.
     # false: every requested browser window opens visibly.
-    headless: true
+    headless: false
     ignore_https_errors: true
     # Keep process. Each virtual user gets an independent Playwright/browser process.
     isolation: process
@@ -112,7 +112,7 @@ ui_performance:
     user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
     # eStore application startup can exceed 15 seconds after the popup opens.
     # Playwright returns immediately when the element is ready; these are maximum limits only.
-    action_timeout_ms: 60000
+    action_timeout_ms: 30000
     navigation_timeout_ms: 90000
 
   execution:
