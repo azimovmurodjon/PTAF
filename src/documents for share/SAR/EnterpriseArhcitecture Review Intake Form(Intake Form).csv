@@ -1,0 +1,61 @@
+F.N.B. Enterprise Architecture (EA),,,,,
+,Review Intake Form,,,,
+Complete all required fields before submitting for triage. Yellow cells are requester inputs; calculated cells update automatically.,,,,,
+,,,,,
+EA Links,,,,,
+EA Standards,Enterprise Architecture Standards,,,,
+EA diagram template,Enterprise Architecture Reference Architecture Template.vsdx,,,,
+,,,,,
+Required Completed,Required Total,Readiness %,Recommended Stage,Target Review Date,Request ID
+0,20,0%,Draft,,EA-20261124-010
+,,,,,
+SECTION,Required?,Field,Entry / Selection,Help / Acceptance Criteria,Owner
+REQUEST DETAILS,,,,,
+,Yes,Project / initiative name,,Use the business-approved initiative name.,Requester
+,Yes,Requester name,,Primary contact for questions and follow-up.,Requester
+,Yes,Business owner,,Accountable executive or product owner.,Business
+,Yes,Department / Portfolio,,Owning organization or portfolio.,Requester
+,Yes,Review type,,Select the type of architecture review requested.,Requester
+,No,Other Review Type,,"Required if ""Other"" review type option is selected",Requester
+,Yes,Target review date,,Requested desire ARB or design-review date.,Requester
+,No,Related ticket / project ID,,Link or ID from project intake Planview PPM.,Requester
+BUSINESS CONTEXT,,,,,
+,Yes,Enterprise Strategy,,Select the primary enterprise strategy alignment by this request.,Business
+,Yes,Business Capability,,Select the primary business capability impacted by this request.,Business
+,Yes,Business Process,,Select the primary business process impacted by this request.,Business
+,No,Business problem / opportunity,,"State the problem, expected outcome, and why review is needed.",Business
+,Yes,Business criticality,,Select impact level if unavailable or degraded.,Business
+,No,Success metrics,,"Define measurable outcomes, KPIs, or OKRs.",Business
+,No,Impacted user groups,,"Internal users, customers, partners, or operational teams.",Business
+ARCHITECTURE SCOPE,,,,,
+,No,Current state summary,,"Briefly describe existing process, systems, and constraints. A supporting reference application/system architecture context diagram would be needed. Include current implemented/deployed region (On-Prem/Cloud; Dev/Test/QA/Prod)",Solution Architect
+,No,Proposed solution summary,,"Describe the proposed target architecture and key design choices accounting for application (UI, Web/Moble) , integration, data (transactional vs analytical), infrastructure (database, server, network), and security.  Include current implemented/deployed region (On-Prem/Cloud; Dev/Test/QA/Prod) ",Solution Architect
+,Yes,Systems / applications impacted,,"List systems, apps, platforms, or services that would change and/or impacted by change. (See Ivanti System for list of applicaitons)",Solution Architect
+,No,Highlevel business scope,,High level scope that drove the propsoed target state design. Provide any reference documents,Solution Architect
+,Yes,User Base,,Customer facing vs Internal facing. Elevated security and support would be required for customer facing.,Solution Architect
+,No,Integration / API impacts,,"Describe inbound/outbound integrations, protocols, and dependencies.",Solution Architect
+,Yes,Hosting model,,Select primary deployment / hosting model.,Solution Architect
+,Yes,Architecture diagrams attached?,,"Confirm diagrams are linked in evidence or repository. Ensure reference and phyical architecture context diagram are included. Depeat difference across dev, test, prod-QA, prod)",Solution Architect
+DATA,,,,,
+,Yes,Application Data Generation,,Select from list the system primary type of data systems generates. Either transactional online system or predominately reporting and analytics solution. If both ensure that both designs are included  in the data architecture diagram.,Data Owner
+,No,Data sources and lineage,,Identify authoritative sources and major transformations. A context diagram is required to support description,Data Architect
+,Yes,Data classification,,Select highest classification of data handled.,Data Owner
+,Yes,Personal / regulated data?,,"Select Yes, No, or TBD for PII/PHI/PCI/regulated data. If Yes, ensure that masking and encryption is included on your target architecture.",Data Owner
+,Yes,Data Latency,,"Select the primary data latency - real-time, near-real-time, daily etc",Data Owner
+,Yes,Modeling,,"Select from list the of model used. If Generative AI provide model design details including type of back end engine, training, and monitoring design",Data Architect
+,No,Data/AI architecture design,,AI architecture design,Data Architect
+SECURITY,,,,,
+,Yes,User Access,,"List all the different types of users, the priviledges and who the access owner is. Include end-users, appplication support users, admins etc.",Business
+,No,Security architecture,,"Provide authentication and authorization methods, audit monitoring capability, privacy handling  approach",Solution Architect
+,No,Security review required?,Yes,"Select Yes, No, or TBD based on risk and data sensitivity. ",Security
+,No,Threat model / risk assessment link,,Provide link if available or note planned date.,Security
+,No,Compliance obligations,,"List relevant policy, regulatory, contractual, or audit obligations.",Compliance
+,No,Security architecture design,,Security architecture design,Security Architect
+INFRASTRUCTURE and OPERATIONS,,,,,
+,No,Non-functional requirements,,"Availability, performance, scalability, RTO/RPO, resiliency.",Operations
+,No,Support / run model,,"Who operates, monitors, patches, and supports the solution?",Operations
+,No,Deployment approach,,"Release path, CI/CD, environment promotion, rollback strategy.",Delivery
+,No,Known risks / decisions needed,,"List unresolved decisions, exception requests, or open risks.",Solution Architect
+,No,Supporting evidence links,,"Architecture deck, diagrams, backlog, data model, security docs.",Requester
+GOVERNANCE,,,,,
+,No,Deviation from EA Policy and Standards,,List any deviation from policy and standards and why,Operations
